@@ -1,0 +1,148 @@
+* {
+    margin: 0;
+    padding: 0;
+    font-family: 'Poppins', sans-serif;
+    font-weight: 400;
+}
+
+body {
+    background-color: #f0f2f5;
+}
+
+.menu {
+    width: 100%;
+    padding: 10px;
+    text-align: center;
+    background-color: #ffffff;
+    box-shadow: 0 2px 4px rgba(0,0,0,0.1);
+}
+
+.menu a {
+    text-decoration: none;
+    color: #333333;
+    font-family: 'Poppins', sans-serif;
+    font-size: 14px;
+    font-weight: 500;
+    transition: color 0.3s ease;
+}
+
+.menu a:hover {
+    color: #007bff;
+    font-size: 14px;
+    font-weight: 500;
+    border-bottom: 1px solid #007bff;
+}
+
+.containner {
+    width: 100%;
+    min-height: 87vh;
+    padding: 20px;
+    text-align: center;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    background-color: #ffffff;
+    box-shadow: 0 4px 8px rgba(0,0,0,0.1);
+    border-radius: 10px;
+    margin: 20px auto;
+}
+
+.containner img {
+    width: 78px;
+    position: static;
+    margin-bottom: 20px;
+}
+
+.containner h3 {
+    color: #333333;
+    font-size: 48px;
+    font-family: 'Poppins', sans-serif;
+    font-weight: 600;
+}
+
+.containner p {
+    font-size: 18px;
+    color: #666666;
+    font-family: 'Poppins', sans-serif;
+    font-weight: 400;
+    max-width: 600px;
+}
+
+footer {
+    width: 100%;
+    padding: 15px;
+    text-align: center;
+    background-color: #333333;
+    color: #ffffff;
+}
+
+footer p {
+    font-size: 14px;
+    font-family: 'Poppins', sans-serif;
+    font-weight: 400;
+    margin: 0;
+}
+
+/* Melhorias para a página de receitas */
+.recipe-cards-container {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 20px; /* Adiciona um espaçamento entre os cards */
+    padding: 20px;
+}
+
+.recipe-card {
+    background-color: #ffffff;
+    border-radius: 10px;
+    box-shadow: 0 4px 8px rgba(0,0,0,0.1);
+    transition: transform 0.3s ease;
+    width: 100%;
+    max-width: 350px; /* Define uma largura máxima para os cards */
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    padding: 20px;
+}
+
+.recipe-card:hover {
+    transform: translateY(-5px);
+}
+
+.recipe-card-img {
+    border-radius: 10px;
+    width: 100%;
+    height: auto;
+    margin-bottom: 15px;
+}
+
+.recipe-card-title {
+    color: #333333;
+    font-size: 24px;
+    font-weight: 600;
+    margin-bottom: 10px;
+}
+
+.ingredients-list {
+    width: 100%;
+    padding: 0;
+    list-style: none;
+}
+
+.ingredients-list li {
+    background-color: #f8f9fa;
+    border: 1px solid #e9ecef;
+    border-radius: 5px;
+    margin-bottom: 5px;
+    padding: 10px;
+    color: #555555;
+    font-size: 16px;
+}
+
+.instructions-text {
+    color: #666666;
+    font-size: 16px;
+    line-height: 1.5;
+    text-align: center;
+}
